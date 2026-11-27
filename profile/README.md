@@ -37,15 +37,15 @@ is the reference.
 
 ## Design philosophy
 
-Zane gives inherited language design no special authority. **Existing languages are things to investigate, not templates to follow.** Every feature and restriction is expected to earn its place from first principles rather than from convention.
+Zane gives inherited language design no special authority. **Existing languages are subjects to investigate, not templates to follow.** Every feature and restriction is expected to earn its place from first principles rather than from convention.
 
-That also means making deliberately strong claims. Strong claims are easy to falsify; when one breaks, the counterexample exposes a requirement the design was missing. Zane's own decisions are subject to the same treatment — nothing is preserved merely because we already designed it that way.
+The design therefore makes deliberately strong claims. Strong claims are easy to falsify; when one breaks, the counterexample exposes a requirement the design was missing. Zane's own decisions are subject to the same treatment — nothing is preserved merely because we already designed it that way.
 
-The longer reasoning, including the bets that survived and the ones that did not, lives in the [specification's design stories](https://github.com/zane-lang/spec/tree/main/stories).
+The longer reasoning, including the bets that survived and the bets that did not, lives in the [specification's design stories](https://github.com/zane-lang/spec/tree/main/stories).
 
 ## Repositories
 
-| Repository | What it is |
+| Repository | Contents |
 | --- | --- |
 | [**zane**](https://github.com/zane-lang/zane) | The `zane` command: create, build, run and test projects. Start here. |
 | [**spec**](https://github.com/zane-lang/spec) | The language specification and its design stories. |

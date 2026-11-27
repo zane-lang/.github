@@ -18,8 +18,8 @@ Need help with Zane? Here's where to look.
 ## Reporting bugs
 
 Use the **bug report** issue template on the relevant repository. Include a
-minimal reproduction, the version or commit you're on, and what you expected to
-happen.
+minimal reproduction, the version or commit you're on, and the result you
+expected.
 
 ## Security issues
 

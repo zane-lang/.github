@@ -16,7 +16,7 @@ Instead, use GitHub's private vulnerability reporting:
 3. Click **Report a vulnerability** to open a private advisory.
 
 If private reporting is not enabled on a particular repository, open an issue
-asking a maintainer to contact you — **without disclosing the details of the
+and ask a maintainer to contact you — **without disclosing the details of the
 vulnerability** — and we will arrange a private channel.
 
 ## What to include

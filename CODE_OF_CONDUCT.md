@@ -1,3 +1,4 @@
+<!-- This file keeps the Contributor Covenant's wording. prose-lint: ignore-file -->
 # Contributor Covenant Code of Conduct
 
 ## Our Pledge
