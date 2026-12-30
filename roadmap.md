@@ -41,12 +41,14 @@ Legend: `[x]` done · `[~]` in progress · `[ ]` planned · `[-]` paused
 
 ## The `zane` command — [`zane`](https://github.com/zane-lang/zane)
 
-- [x] Projects: `init`, `check`, `build`, `run`, `test`, `clean`
+- [x] Projects: `new`, `check`, `build`, `run`, `test`, `clean`
 - [x] Dependencies: `add`, `remove`, `update`, `dev`, `remap`, `fetch`, `tree`, the package cache
 - [x] Toolchains: `toolchain install`, `toolchain update`, `self update`
 - [x] Inspecting the compiler's view of a program: `inspect`
 - [x] Released binaries and installers for Linux, macOS and Windows
-- [ ] Publishing packages: `release` and `release upload`
+- [x] Publishing libraries and programs: `pack` and the
+  [release workflows](https://github.com/zane-lang/zane/blob/main/docs/project-releases.md)
+  for GitHub Actions
 
 ## Standard packages
 
@@ -54,7 +56,10 @@ Packages provided by Zane itself.
 
 - [x] `core` — basic types, text, containers, control flow, console — [`std`](https://github.com/zane-lang/std)
 - [x] `math` — math functions over `core`'s numbers — [`std`](https://github.com/zane-lang/std)
-- [ ] `regex` — regular expressions — [`std`](https://github.com/zane-lang/std)
+- [x] `regex` — regular expressions — [`std`](https://github.com/zane-lang/std)
+- [x] `io`, `path`, `json`, `time`, `random`, `encoding`, `hash`, `env`, `process`,
+  `gpu` — files, paths, JSON, time, random numbers, encodings, hashes, environment
+  variables, running other programs, the graphics card — [`std`](https://github.com/zane-lang/std)
 
 ## Tooling & ecosystem
 
@@ -63,15 +68,17 @@ Packages provided by Zane itself.
   - [x] Neovim plugin — [`zane-nvim`](https://github.com/zane-lang/zane-nvim)
   - [x] Typst syntax highlighting, generated from the compiler's grammar
   - [x] Tree-sitter grammar for Coda — [`tree-sitter-coda`](https://github.com/zane-lang/tree-sitter-coda)
-  - [ ] Language server (LSP)
-- [~] **Documentation**
+  - [x] Language server (LSP), which editors start with `zane lsp`
+- [x] **Documentation**
   - [x] Reference: the [specification](https://github.com/zane-lang/spec)
-  - [ ] A beginner's guide or tutorial
+  - [x] For beginners: [install Zane](https://zane-lang.org/docs/install), a
+    [first project](https://zane-lang.org/docs/first-project) and a
+    [language tour](https://zane-lang.org/docs/tour)
 - [x] **Project presence**
   - [x] Brand & logos — [`logos`](https://github.com/zane-lang/logos)
   - [x] Organization profile & community health files — [`.github`](https://github.com/zane-lang/.github)
-  - [-] Website — [`website`](https://github.com/zane-lang/website)
-  - [-] Documentation site — [`docs`](https://github.com/zane-lang/docs)
+  - [x] Website, <https://zane-lang.org> — [`website`](https://github.com/zane-lang/website)
+  - [x] Learn pages, <https://zane-lang.org/docs> — [`docs`](https://github.com/zane-lang/docs)
 - [-] **`checkpoint`** — a shell-history rollback utility — [`checkpoint`](https://github.com/zane-lang/checkpoint)
 
 ## Contributing
