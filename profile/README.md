@@ -39,8 +39,8 @@ These parts of the syntax may look new:
 - **`!` marks a method call that may change the object before it.**
   `console!print(…)` may change `console`. A call with `:`, such as
   `list:size()`, only reads `list`.
-- **`main` receives the console as a parameter.** Code that is not given the
-  console cannot print.
+- **`main` receives the console as a parameter.** The console is the
+  program's standard output, and only code that receives it can write to it.
 
 ## Start here
 
