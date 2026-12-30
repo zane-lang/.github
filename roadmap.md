@@ -57,8 +57,9 @@ Packages provided by Zane itself.
 - [x] `core` — basic types, text, containers, control flow, console — [`std`](https://github.com/zane-lang/std)
 - [x] `math` — math functions over `core`'s numbers — [`std`](https://github.com/zane-lang/std)
 - [x] `regex` — regular expressions — [`std`](https://github.com/zane-lang/std)
-- [x] Files, paths, JSON, time, random numbers, encodings, hashes, environment
-  variables, other programs and the graphics card — [`std`](https://github.com/zane-lang/std)
+- [x] `io`, `path`, `json`, `time`, `random`, `encoding`, `hash`, `env`, `process`,
+  `gpu` — files, paths, JSON, time, random numbers, encodings, hashes, environment
+  variables, running other programs, the graphics card — [`std`](https://github.com/zane-lang/std)
 
 ## Tooling & ecosystem
 
