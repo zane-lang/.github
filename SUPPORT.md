@@ -4,8 +4,11 @@ Need help with Zane? Here's where to look.
 
 ## Documentation
 
-- **Installing and using Zane** — [zane-lang/zane](https://github.com/zane-lang/zane)
-- **Language specification** — [zane-lang/spec](https://github.com/zane-lang/spec)
+- **Learning Zane** — [zane-lang.org/docs](https://zane-lang.org/docs): installing
+  Zane, a first project and a language tour. Start here if you are new.
+- **The `zane` command** — [zane-lang/zane](https://github.com/zane-lang/zane)
+- **Standard library** — [zane-lang.org/std](https://zane-lang.org/std)
+- **Language specification** — [zane-lang.org/spec](https://zane-lang.org/spec)
 - **Coda configuration format** — [zane-lang/coda](https://github.com/zane-lang/coda)
 
 ## Questions and discussion
