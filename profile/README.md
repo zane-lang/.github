@@ -1,39 +1,62 @@
 <!-- markdownlint-disable-next-line MD041 -- logo floats before the H1 by design -->
 <img height="96" align="right" src="https://raw.githubusercontent.com/zane-lang/logos/main/zane/zane.svg" alt="Zane logo" />
 
-# Zane
+# Welcome to Zane 👋
 
-**Zane** is a systems programming language built around a simple idea: the
-compiler should keep the intent you wrote down, and turn strictness into
-performance instead of ceremony. It gives you deterministic memory management
-with no garbage collector and no lifetime annotations, without giving up
-safety.
+**Zane** is a systems programming language that compiles to native code. Its
+strict rules give the compiler enough information to make programs fast, and
+Zane programs free memory deterministically, with no garbage collector and no
+lifetime annotations.
+
+New here? You only need to know some other programming language. The
+[Learn pages](https://zane-lang.org/docs) take you from installing Zane to
+writing your own programs.
+
+## A first look
 
 ```zane
 package hello;
 
-import core$;
+import std.core$;
 
-Unit main() {
-	console Console(@program$console);
-	console!print("Hello, Zane!");
+Unit main(console Console) {
+	name String = String("Zane");
+	console!print("Hello, \%name!");
+
+	loop(3) {
+		(i);
+		console!print("Lap " + String(i));
+	}
 	return Unit();
 }
 ```
 
-Zane is young and changes quickly. Its compiler works and is released, but
-there is no tutorial yet: the [specification](https://github.com/zane-lang/spec)
-is the reference.
+This program prints `Hello, Zane!`, then `Lap 1`, `Lap 2` and `Lap 3`.
+These parts of the syntax may look new:
+
+- **A variable's name comes before its type.** `name String` declares a
+  variable `name` of type `String`.
+- **`!` marks a method call that may change the object before it.**
+  `console!print(…)` may change `console`. A call with `:`, such as
+  `list:size()`, only reads `list`.
+- **`main` receives the console as a parameter.** Code that is not given the
+  console cannot print.
 
 ## Start here
 
-1. **Try it**: install the [`zane`](https://github.com/zane-lang/zane) command
-   and follow its first-project steps.
-2. **Learn the ideas**: read the spec's
-   [`foundations.md`](https://github.com/zane-lang/spec/blob/main/spec/foundations.md),
-   then the reading order in the [spec README](https://github.com/zane-lang/spec#where-to-start).
-3. **See real code**: the [`core` package](https://github.com/zane-lang/std/tree/main/lib/core)
-   and its tests are written in Zane.
+1. **Install Zane**: the [install page](https://zane-lang.org/docs/install)
+   covers Linux, macOS and Windows.
+2. **Run your first program**: [Your first project](https://zane-lang.org/docs/first-project)
+   creates, runs and changes a small project.
+3. **Take the tour**: the [language tour](https://zane-lang.org/docs/tour)
+   explains one topic at a time, with programs you can run.
+
+Stuck, or confused by a page? [Getting help](https://github.com/zane-lang/.github/blob/main/SUPPORT.md)
+lists where to ask. Questions from newcomers are welcome.
+
+> [!NOTE]
+> Zane is young. Its major version is still zero, so the language and its tools
+> change between releases, and programs may need updates.
 
 ## Design philosophy
 
@@ -47,17 +70,16 @@ The longer reasoning, including the bets that survived and the bets that did not
 
 | Repository | Contents |
 | --- | --- |
-| [**zane**](https://github.com/zane-lang/zane) | The `zane` command: create, build, run and test projects. Start here. |
+| [**zane**](https://github.com/zane-lang/zane) | The `zane` command: create, build, run and test projects. |
 | [**spec**](https://github.com/zane-lang/spec) | The language specification and its design stories. |
 | [**compiler**](https://github.com/zane-lang/compiler) | `zanec`, the compiler that `zane` runs. |
-| [**std**](https://github.com/zane-lang/std) | The standard library: the `core`, `math` and `regex` packages (numbers, text, lists, control flow, regular expressions). |
+| [**std**](https://github.com/zane-lang/std) | The standard library: numbers, text, lists, control flow, math, files, JSON, regular expressions and more. |
+| [**docs**](https://github.com/zane-lang/docs) | The Learn pages: installation, first project, language tour and guides. |
+| [**website**](https://github.com/zane-lang/website) | The website, [zane-lang.org](https://zane-lang.org). |
 | [**zane-nvim**](https://github.com/zane-lang/zane-nvim) | Neovim support for Zane. |
 | [**coda**](https://github.com/zane-lang/coda) | Coda, the configuration format of Zane's project files. |
 | [**tree-sitter-coda**](https://github.com/zane-lang/tree-sitter-coda) | A Tree‑sitter grammar for Coda. |
 | [**logos**](https://github.com/zane-lang/logos) | The Zane and Coda logos. |
-
-The `website`, `docs`, `template`, `test-package`, `checkpoint` and
-`coderabbit` repositories are not needed to learn or use Zane right now.
 
 ## Get involved
 
