@@ -79,7 +79,6 @@ Packages provided by Zane itself.
   - [x] Organization profile & community health files — [`.github`](https://github.com/zane-lang/.github)
   - [x] Website, <https://zane-lang.org> — [`website`](https://github.com/zane-lang/website)
   - [x] Learn pages, <https://zane-lang.org/docs> — [`docs`](https://github.com/zane-lang/docs)
-- [-] **`checkpoint`** — a shell-history rollback utility — [`checkpoint`](https://github.com/zane-lang/checkpoint)
 
 ## Contributing
 
